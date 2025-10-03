@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clarity Enhancer</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        img { max-width: 400px; margin: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>🔮 Remini-like Clarity Enhancer</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Enhance Image</button>
+    </form>
+
+    {% if input_img %}
+        <h2>Before</h2>
+        <img src="{{ input_img }}">
+        <h2>After</h2>
+        <img src="{{ output_img }}">
+        <br><a href="{{ output_img }}" download>⬇ Download Enhanced Image</a>
+    {% endif %}
+</body>
+</html>
